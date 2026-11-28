@@ -494,6 +494,8 @@ Confirm both cases are gone (elevated `pwsh`):
 "Lab cases:     " + (Test-Path 'C:\LabCases')
 ```
 
+![Baseline restored](evidence/19-baseline-restored.png)
+
 All three lines should say `False`. `C:\LabSetup` is gone too, because it was created after the snapshot was taken, so save the scripts again for the next project.
 
 ## Further reading
